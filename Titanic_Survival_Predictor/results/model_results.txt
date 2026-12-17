@@ -1,0 +1,28 @@
+TITANIC SURVIVAL PREDICTOR - MODEL RESULTS
+
+Dataset:
+Titanic Dataset
+
+Total Passengers:
+891
+
+Survivors:
+342
+
+Did Not Survive:
+549
+
+Machine Learning Model:
+Logistic Regression
+
+Training Data:
+80%
+
+Testing Data:
+20%
+
+Model Accuracy:
+81.01%
+
+Sample Prediction:
+Passenger is likely to SURVIVE
